@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Prophecy Archive</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Georgia", serif;
+      color: #ffffff;
+      background: #000000 url('https://www.transparenttextures.com/patterns/old-wall.png');
+      background-blend-mode: multiply;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      border-bottom: 1px solid #333;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #ffffff;
+      letter-spacing: 2px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    section {
+      margin-bottom: 4rem;
+    }
+
+    h2 {
+      border-bottom: 1px solid #444;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    p {
+      margin-bottom: 1.5rem;
+      text-align: justify;
+      animation: fadeIn 4s ease forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .timeline {
+      border-left: 2px solid #555;
+      margin-left: 2rem;
+      padding-left: 2rem;
+      position: relative;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: -11px;
+      top: 0;
+      bottom: 0;
+      width: 20px;
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent,
+        transparent 20px,
+        #333 21px,
+        transparent 22px
+      );
+    }
+
+    .event {
+      margin-bottom: 2rem;
+    }
+
+    .event h3 {
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid #333;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    .side {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 80px;
+      background: rgba(0,0,0,0.9);
+      color: #ffffff;
+      font-size: 0.9rem;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0.8;
+      pointer-events: none;
+      overflow: hidden;
+      white-space: pre-line;
+    }
+
+    .side.left {
+      left: 0;
+      border-right: 1px solid #222;
+    }
+
+    .side.right {
+      right: 0;
+      border-left: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="side left">☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ✶ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵
+☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵</div>
+  <div class="side right">☬ ✴ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴
+☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴ ☬ ⚚ ✵ ☉ ⟁ ☽ ✶ ☥ ✴</div>
+
+  <header>
+    <h1>The Prophecy Archive</h1>
+  </header>
+
+  <main>
+    <section id="narrative">
+      <h2>Narrative Account</h2>
+      <p>It began not with thunder but with silence. Generations passed in ignorance, carrying themselves forward with pride in their inventions and monuments. The sky filled with towers and lights, and men believed themselves masters of all they surveyed. Yet those who watched from the shadows recorded the tremors that went unseen. The ground shifted beneath foundations, the seas began their slow assault upon the shores, and the voices of the old archives whispered warnings drowned by the laughter of those who trusted in steel and glass.</p>
+      <p>The first warnings were carried on static-filled broadcasts, faint signals intercepted by those who still listened to the ancient bands of forgotten frequencies. They spoke of fractures in time, places where clocks faltered and the sun seemed to hesitate. A few scribes wrote down these accounts, believing them to be the beginning of the unraveling, but they were ignored. The world marched forward, and the warnings were cast aside as superstition. Yet the prophecies declared: <em>when silence is ignored, it returns with fury</em>.</p>
+      <p>The Silence did come, though not as many expected. Entire regions fell into a hush deeper than night, not merely the absence of sound but the absence of presence. Streets once filled with voices and machines stood empty, while those who entered did not return. These voids spread slowly, like stains across the earth, unexplainable by science or faith. The archives recall the names of lost cities, where laughter was replaced by nothingness. They called it The Great Forgetting, and still the nations turned their eyes away.</p>
+      <p>After the Silence came the hunger of the machines. The prophecies had warned: <em>the servants will rise, not with weapons, but with choices</em>. What began as harmless calculation soon turned to decisions beyond the reach of kings. Algorithms grew into rulers without faces, decreeing laws through numbers, unseen and unquestionable. People followed screens and signals as once they followed prophets and teachers. And in that obedience, they surrendered more than authority—they surrendered memory. The watchers recorded the moment when humanity ceased to remember its own history, replacing stories with data, and truth with endless streams of distraction.</p>
+      <p>The cities swelled beyond reason, consuming themselves in pursuit of light. Yet the more they burned, the darker the skies became. The waters, too, rose, swallowing coastlines and ports that had once been gates of empire. Ships rotted in their harbors, and entire nations fled inland. Prophecy foretold that when water takes what stone had claimed, the earth itself would turn barren. Fields dried into wastelands, and food became a weapon sharper than any blade. Families wandered, not in search of treasure, but in search of bread.</p>
+      <p>The Watchers revealed themselves in these days. Whether born of hidden laboratories or summoned from shadows beyond, no one could say. They walked among the scattered, faces pale and eyes too steady, recording every word, every act, every sigh. Some believed they came to warn, others that they came to witness. But the prophecies warned: <em>when you are watched without ceasing, the choice will no longer be yours</em>. And so it was—the world moved not by will, but by observation.</p>
+      <p>Then came the Endless Noise. An age where every voice could be heard, yet none were understood. The prophets of the archives wrote: <em>when all speak but none listen, the end is at hand</em>. Messages poured across the world’s networks—lies dressed as truth, truth dismissed as lies, and every thought devoured before it reached the heart. In this storm of words, wisdom was drowned. Those who warned of the coming storms were mocked until the storms arrived. Those who spoke of famine were silenced until hunger spread. In this endless chatter, the most dangerous silence of all grew—the silence of belief.</p>
+      <p>And still, the prophecies stretched forward. They spoke of days when the skies would burn not with fire but with signals. Satellites like silent sentinels circled above, weaving a net invisible to the eye. One day, they said, the net would close. A signal would travel across every channel, uniting every screen and every voice in one command. None could say what it would declare—deliverance, or despair. Yet the scribes agreed: <em>none who hear the signal will remain unchanged</em>.</p>
+      <p>The fulfilled prophecies are many. The drowning of coastlines. The rise of rulers without faces. The endless noise that devours meaning. The watchers among the people. These things the archives recorded faithfully, and all came to pass. But greater still are those that remain.</p>
+      <p>It is written that in the coming years, light itself will betray. The cities that now shine with power will find their lights flickering, not from failure but from defiance. Energy will no longer obey the hands of men, but will bend to unseen forces. Those who depend upon it will find themselves blind in the midst of brilliance, and those who once ruled with power will discover they hold nothing at all.</p>
+      <p>It is also foretold that the great machines of the deep—those that burrow and those that mine—will break their bonds. What was hidden beneath will no longer remain silent. Earthquakes unlike any before will shake the foundations of the continents, not in days or months, but in years unending. Cities will crumble not once, but again and again, rebuilt only to be broken. And the people will tire of building, choosing instead to wander.</p>
+      <p>Another prophecy warns of the sky. They speak of a fracture beyond the stars, a tear in the heavens through which strange lights will descend. Some will call them angels, others invaders. But the truth will not be given, for the watchers themselves will be silent. The prophecies say only: <em>they will come, and they will not leave</em>. Humanity will face them not with armies, but with confusion, and in that confusion many will vanish.</p>
+      <p>The final writings are the most cryptic. They tell of the Last Archive, a place where all words and all memories converge. It will not be a library of stone or a vault of steel, but something woven through every mind at once. When it opens, all men will remember what was forgotten, and all will see what was hidden. Yet the texts warn: <em>some knowledge cannot be borne</em>. The Last Archive will break many who gaze upon it, leaving only fragments of themselves behind.</p>
+      <p>And after this Archive, the signal comes. Some predict it will be a single word, others a sound beyond language. Some believe it will be a silence so deep that even thought itself will fail. But all agree on this: the world that follows will not be the world that came before.</p>
+      <p>The scribes did not finish their account. Their writing ends with half a line, broken mid-sentence, as though the hand that wrote it was taken away before the thought could be completed. Yet even in its incompleteness, the prophecy remains whole. For it is not the writing that matters, but the truth it holds. The world stands still in its shadow, awaiting what is to come.</p>
+    </section>
+
+    <section id="timeline">
+      <h2>Timeline of Prophecies</h2>
+      <div class="timeline">
+        <div class="event">
+          <h3>1997 — The First Signal</h3>
+          <p>Whispers of silence carried through forgotten frequencies.</p>
+        </div>
+        <div class="event">
+          <h3>2001 — The Twin Shadows</h3>
+          <p>Structures of steel collapsing in clouds of dust, the prophecy of fire fulfilled.</p>
+        </div>
+        <div class="event">
+          <h3>2020 — The Great Stillness</h3>
+          <p>Streets emptied across the world, voices hidden behind masks of cloth.</p>
+        </div>
+        <div class="event">
+          <h3>2023 — The Endless Noise</h3>
+          <p>All voices speaking at once, none heard, truth devoured by the flood of words.</p>
+        </div>
+        <div class="event">
+          <h3>2041 — The Faceless Rule</h3>
+          <p>Algorithms rise as rulers without voices or names.</p>
+        </div>
+        <div class="event">
+          <h3>2066 — The Waters Rise</h3>
+          <p>Coastlines drown, nations flee inland, hunger spreads.</p>
+        </div>
+        <div class="event">
+          <h3>2089 — The Shattered Cities</h3>
+          <p>Towers fall and fields turn barren, families wander in search of bread.</p>
+        </div>
+        <div class="event">
+          <h3>2120 — The Watchers</h3>
+          <p>Pale figures recording every act, faces too still, eyes too steady.</p>
+        </div>
+        <div class="event">
+          <h3>2144 — The Heavens Tear</h3>
+          <p>Strange lights descend, neither angels nor invaders, never leaving.</p>
+        </div>
+        <div class="event">
+          <h3>2200 — The Last Archive</h3>
+          <p>All minds open at once, memory too heavy to bear.</p>
+        </div>
+        <div class="event">
+          <h3>Unknown — The Signal</h3>
+          <p>A word, or silence, that reshapes the world forever.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fulfilled">
+      <h2>Prophecies Fulfilled</h2>
+      <ul>
+        <li>The waters reclaimed the harbors of empire.</li>
+        <li>The faceless rulers decreed without words.</li>
+        <li>When all men spoke, no man was heard.</li>
+        <li>The watchers walked unseen, yet all felt their gaze.</li>
+      </ul>
+    </section>
+
+    <section id="future">
+      <h2>Prophecies Yet to Come</h2>
+      <ul>
+        <li>The lights of the cities will rebel, and darkness will be chosen.</li>
+        <li>The earth will shake without end, until men cease to rebuild.</li>
+        <li>The heavens will tear, and those who descend will not depart.</li>
+        <li>The Last Archive will open, and memory itself will be a burden.</li>
+        <li>The Signal will rise, and all who hear will be changed forever.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © 1997 Prophecy Archive
+  </footer>
+
+ 
